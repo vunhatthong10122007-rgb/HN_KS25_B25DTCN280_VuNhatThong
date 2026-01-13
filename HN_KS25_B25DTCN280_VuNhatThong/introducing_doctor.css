@@ -1,0 +1,50 @@
+.box1{
+    background-color: #fff7ed;
+    font-family: cursive;
+}
+h1{
+    background-color: #fde68a;
+    color: #78350F;
+    text-align: center;
+}
+
+.menu{
+    color:#78350F;
+    text-align: center;
+    background-color: #fed7aa;
+}
+
+a:hover{
+    background-color: #78350F;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a{
+    text-decoration: none;
+    font-weight: bold;
+    color: #78350F;
+}
+.img{
+    text-align: center;
+}
+
+h2{
+    color: #78350F;
+}
+
+.white{
+    background-color: white;
+}
+
+.hover:hover{
+    color: yellow;
+    background-color: #78350F;
+}
+
+.fd{
+    text-align: center;
+    color: white;
+    background-color: #78350F;
+}
